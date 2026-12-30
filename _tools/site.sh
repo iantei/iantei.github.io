@@ -52,7 +52,7 @@ cmd_list() {
   printf '%-10s %-11s %-8s %s\n' SNAPSHOT DATE COMMIT NOTE
   for t in $(snapshots); do
     printf '%-10s %-11s %-8s %s%s\n' "$t" \
-      "$(git for-each-ref --format='%(creatordate:short)' "refs/tags/$t")" \
+      "$(git log -1 --format=%cs "$t^{commit}")" \
       "$(git rev-parse --short "$t^{commit}")" \
       "$(git for-each-ref --format='%(contents:subject)' "refs/tags/$t")" \
       "$([ "$t" = "$live" ] && echo '   <- live')"
