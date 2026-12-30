@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ananta Narayan Shrestha</title>
-  <meta name="description" content="Ananta Narayan Shrestha, software engineer in New York. Research interests: trustworthy machine learning, software testing and fuzzing, and computing for transportation, energy and sustainability.">
+  <meta name="description" content="Ananta Narayan Shrestha, software engineer in New York: AI/ML systems, data pipelines and HPC, software testing and fuzzing, and research software for transportation and energy.">
   <meta name="author" content="Ananta Narayan Shrestha">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Ananta Narayan Shrestha">
-  <meta property="og:description" content="Software engineer in New York. Trustworthy machine learning, software testing and fuzzing, and computing for transportation and energy.">
+  <meta property="og:description" content="Software engineer in New York: AI/ML systems, data pipelines and HPC, software testing and fuzzing, and research software for transportation and energy.">
   <meta property="og:url" content="https://iantei.github.io/">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://iantei.github.io/">
@@ -28,11 +28,11 @@
       <nav class="topnav" aria-label="Sections">
         <a href="#about">About</a>
         <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#research">Research</a>
-        <a href="#open-source">Open source</a>
         <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#open-source">Open source</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
       </nav>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch between light and dark theme">
         <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
@@ -55,6 +55,7 @@
         <p class="role">Software Engineer, Exito Tech</p>
         <p class="role-sub">Previously Research Software Engineer Intern, National Laboratory of the Rockies (formerly NREL)</p>
         <p class="location">New York, NY</p>
+        <p class="open-to"><span class="dot" aria-hidden="true"></span>Open to software engineering roles in AI/ML systems, data infrastructure and research software</p>
         <ul class="profile-links">
           <li><a href="mailto:anshrest@asu.edu">Email</a></li>
           <li><a href="Ananta_Narayan_Shrestha_CV.pdf">CV</a></li>
@@ -91,6 +92,20 @@
       </div>
     </section>
 
+    <!-- ================= HIGHLIGHTS ================= -->
+    <section id="highlights" class="section" aria-label="Highlights">
+      <ul class="stats">
+        <li><span class="stat">10&#8239;h &rarr; 30&#8239;min</span>
+          <span class="stat-label">1&#8239;TB HPC scenario pipeline for national-scale EV charging and grid planning</span></li>
+        <li><span class="stat">5&#8239;ms</span>
+          <span class="stat-label">Real-time audio module for Philips' Lumify iOS app, under an FDA-regulated release process</span></li>
+        <li><span class="stat">2 critical</span>
+          <span class="stat-label">Memory-management vulnerabilities found by fuzzing Yahoo's production DNS infrastructure</span></li>
+        <li><span class="stat">32 merged PRs</span>
+          <span class="stat-label">Open-source research software: OpenPATH (28) and RouteE Compass in Rust (4)</span></li>
+      </ul>
+    </section>
+
     <!-- ================= NEWS ================= -->
     <section id="news" class="section">
       <h2>News</h2>
@@ -113,6 +128,110 @@
         <li><span class="date">May 2024</span>
           <span>Graduated from Arizona State University with an M.S. in Computer Science, With Distinction.</span></li>
       </ul>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+
+      <article class="entry">
+        <header class="entry-head">
+          <div>
+            <h3>Software Engineer</h3>
+            <p class="org">Exito Tech Inc. &middot; New York, NY</p>
+          </div>
+          <p class="dates">Dec 2025 &ndash; Present</p>
+        </header>
+        <ul class="bullets">
+          <li>Building an AI chatbot on AWS using Anthropic Claude and retrieval-augmented generation to improve
+            response grounding and quality.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header class="entry-head">
+          <div>
+            <h3>Research Software Engineer Intern</h3>
+            <p class="org">National Laboratory of the Rockies (formerly NREL), U.S. DOE &middot; Golden, CO</p>
+          </div>
+          <p class="dates">Aug 2023 &ndash; Sep 2025</p>
+        </header>
+        <ul class="bullets">
+          <li><strong>Commute-mode inference.</strong> Built a machine-learning pipeline (random forest with
+            feature engineering and cross-validation) for deployment-stage commute-mode inference over
+            large-scale mobility datasets.</li>
+          <li><strong>EVI-Grid National Framework</strong> (national-scale EV charging and grid planning).
+            Built and validated a 1&#8239;TB scenario-processing pipeline on HPC (Python, Polars, Parquet, Slurm),
+            reducing execution time from 10 hours to 30 minutes by downsampling scenario cases, modifying the
+            model, and running stages that were independent of the workflow state concurrently. Built the
+            project's test framework and a Pydantic validation layer enforcing strict configuration schemas.</li>
+          <li><strong>EVI-Pro</strong> (EV charging-infrastructure projection model). Reworked how the model code
+            handled inputs and generated outputs, enforced Pydantic validation, split scenario runs by modeling
+            stage, and built automated documentation publishing (GitHub Actions, Jupyter Book, GitHub Pages).</li>
+          <li><strong>OpenPATH</strong> (open-source smartphone travel-diary platform, 5,000+ users across 34
+            deployments). Redesigned the public dashboard and built its first automated test pipeline (GitHub
+            Actions, Docker Compose, pytest with coverage) after refactoring notebook-bound chart code into
+            importable, testable modules, cutting testing overhead by up to 60%. Wrote the public
+            <a href="https://github.com/e-mission/em-public-dashboard/issues/171" rel="noopener">design proposal</a>
+            comparing notebook-level testing with module decoupling.</li>
+          <li><strong>RouteE Compass</strong>, an open-source energy-aware routing engine in Rust enabling Google
+            Maps' eco-routing. Recognized with the U.S. DOE Vehicle Technologies Office AMR Team Award, 2025.</li>
+          <li><strong>On-demand transit and eVTOL.</strong> Collected and analyzed data for researchers'
+            electrification case studies, contributing to the ICTD 2025 and 2026 ODT presentations listed under Publications.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header class="entry-head">
+          <div>
+            <h3>Software Engineer Intern II</h3>
+            <p class="org">Yahoo Inc., Edge Infrastructure &middot; Champaign, IL</p>
+          </div>
+          <p class="dates">May 2023 &ndash; Aug 2023</p>
+        </header>
+        <ul class="bullets">
+          <li>Integrated four fuzzing engines (Google FuzzTest, libFuzzer, AFL++, Honggfuzz) into Yahoo's
+            large-scale production DNS infrastructure in C++17, identifying and reporting two critical
+            memory-management vulnerabilities.</li>
+          <li>Authored a ~50-page report on coverage-guided fuzzing engines: the available integration methods,
+            the tradeoffs of each, and how to reproduce the setup unaided.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header class="entry-head">
+          <div>
+            <h3>Project Team Leader, graduate research project</h3>
+            <p class="org">Arizona State University &middot; Tempe, AZ</p>
+          </div>
+          <p class="dates">Jan 2023 &ndash; May 2023</p>
+        </header>
+        <ul class="bullets">
+          <li>Led a team of seven graduate students on information assurance and security in machine learning,
+            targeting malicious URL detection in social networks; investigated DCNN and CNN approaches.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <header class="entry-head">
+          <div>
+            <h3>Software Engineer I &amp; II</h3>
+            <p class="org">Philips India Ltd., Ultrasound R&amp;D &middot; Bangalore, India</p>
+          </div>
+          <p class="dates">Jun 2018 &ndash; Jun 2022</p>
+        </header>
+        <ul class="bullets">
+          <li>Architected a multi-threaded, low-latency (5&#8239;ms) real-time audio processing module (Swift, C++,
+            AVFoundation/AVAudioEngine) for Pulse Wave Doppler playback on the Lumify iOS app, under an
+            FDA-regulated release process.</li>
+          <li>Triaged and resolved critical multi-threading and connectivity defects in a 20&#8239;GB legacy C++
+            codebase; built a C++/C# static-analysis CLI tool that identified stale parameters, resolving ten
+            high-priority production incidents.</li>
+          <li>Rhythm Service Platform (C++, MVVM): designed multi-level user login using a publish-subscribe
+            pattern and layered architecture, maintaining &gt;95% platform-layer and &gt;85% application-layer
+            unit test coverage.</li>
+        </ul>
+      </article>
     </section>
 
     <!-- ================= PUBLICATIONS ================= -->
@@ -150,58 +269,6 @@
       </ol>
     </section>
 
-    <!-- ================= RESEARCH EXPERIENCE ================= -->
-    <section id="research" class="section">
-      <h2>Research experience</h2>
-
-      <article class="entry">
-        <header class="entry-head">
-          <div>
-            <h3>Research Software Engineer Intern</h3>
-            <p class="org">National Laboratory of the Rockies (formerly NREL), U.S. DOE &middot; Golden, CO</p>
-          </div>
-          <p class="dates">Aug 2023 &ndash; Sep 2025</p>
-        </header>
-        <ul class="bullets">
-          <li><strong>Commute-mode inference.</strong> Built a machine-learning pipeline (random forest with
-            feature engineering and cross-validation) for deployment-stage commute-mode inference over
-            large-scale mobility datasets.</li>
-          <li><strong>EVI-Grid National Framework</strong> (national-scale EV charging and grid planning).
-            Built and validated a 1&#8239;TB scenario-processing pipeline on HPC (Python, Polars, Parquet, Slurm),
-            reducing execution time from 10 hours to 30 minutes by downsampling scenario cases, modifying the
-            model, and running stages that were independent of the workflow state concurrently. Built the
-            project's test framework and a Pydantic validation layer enforcing strict configuration schemas.</li>
-          <li><strong>EVI-Pro</strong> (EV charging-infrastructure projection model). Reworked how the model code
-            handled inputs and generated outputs, enforced Pydantic validation, split scenario runs by modeling
-            stage, and built automated documentation publishing (GitHub Actions, Jupyter Book, GitHub Pages).</li>
-          <li><strong>OpenPATH</strong> (open-source smartphone travel-diary platform, 5,000+ users across 34
-            deployments). Redesigned the public dashboard and built its first automated test pipeline (GitHub
-            Actions, Docker Compose, pytest with coverage) after refactoring notebook-bound chart code into
-            importable, testable modules, cutting testing overhead by up to 60%. Wrote the public
-            <a href="https://github.com/e-mission/em-public-dashboard/issues/171" rel="noopener">design proposal</a>
-            comparing notebook-level testing with module decoupling.</li>
-          <li><strong>RouteE Compass</strong>, an open-source energy-aware routing engine in Rust enabling Google
-            Maps' eco-routing. Recognized with the U.S. DOE Vehicle Technologies Office AMR Team Award, 2025.</li>
-          <li><strong>On-demand transit and eVTOL.</strong> Collected and analyzed data for researchers'
-            electrification case studies, contributing to the ICTD 2025 and 2026 ODT presentations above.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <header class="entry-head">
-          <div>
-            <h3>Project Team Leader, graduate research project</h3>
-            <p class="org">Arizona State University &middot; Tempe, AZ</p>
-          </div>
-          <p class="dates">Jan 2023 &ndash; May 2023</p>
-        </header>
-        <ul class="bullets">
-          <li>Led a team of seven graduate students on information assurance and security in machine learning,
-            targeting malicious URL detection in social networks; investigated DCNN and CNN approaches.</li>
-        </ul>
-      </article>
-    </section>
-
     <!-- ================= OPEN SOURCE ================= -->
     <section id="open-source" class="section">
       <h2>Open-source contributions</h2>
@@ -236,60 +303,6 @@
       </ul>
     </section>
 
-    <!-- ================= INDUSTRY EXPERIENCE ================= -->
-    <section id="experience" class="section">
-      <h2>Industry experience</h2>
-
-      <article class="entry">
-        <header class="entry-head">
-          <div>
-            <h3>Software Engineer</h3>
-            <p class="org">Exito Tech Inc. &middot; New York, NY</p>
-          </div>
-          <p class="dates">Dec 2025 &ndash; Present</p>
-        </header>
-        <ul class="bullets">
-          <li>Building an AI chatbot on AWS using Anthropic Claude and retrieval-augmented generation to improve
-            response grounding and quality.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <header class="entry-head">
-          <div>
-            <h3>Software Engineer Intern II</h3>
-            <p class="org">Yahoo Inc., Edge Infrastructure &middot; Champaign, IL</p>
-          </div>
-          <p class="dates">May 2023 &ndash; Aug 2023</p>
-        </header>
-        <ul class="bullets">
-          <li>Integrated four fuzzing engines (Google FuzzTest, libFuzzer, AFL++, Honggfuzz) into Yahoo's
-            large-scale production DNS infrastructure in C++17, identifying and reporting two critical
-            memory-management vulnerabilities.</li>
-          <li>Authored a ~50-page report on coverage-guided fuzzing engines: the available integration methods,
-            the tradeoffs of each, and how to reproduce the setup unaided.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <header class="entry-head">
-          <div>
-            <h3>Software Engineer I &amp; II</h3>
-            <p class="org">Philips India Ltd., Ultrasound R&amp;D &middot; Bangalore, India</p>
-          </div>
-          <p class="dates">Jun 2018 &ndash; Jun 2022</p>
-        </header>
-        <ul class="bullets">
-          <li>Architected a multi-threaded, low-latency (5&#8239;ms) real-time audio processing module (Swift, C++,
-            AVFoundation/AVAudioEngine) for Pulse Wave Doppler playback on the Lumify iOS app, under an
-            FDA-regulated release process.</li>
-          <li>Triaged and resolved critical multi-threading and connectivity defects in a 20&#8239;GB legacy C++
-            codebase; built a C++/C# static-analysis CLI tool that identified stale parameters, resolving ten
-            high-priority production incidents.</li>
-        </ul>
-      </article>
-    </section>
-
     <!-- ================= PROJECTS ================= -->
     <section id="projects" class="section">
       <h2>Selected projects</h2>
@@ -318,6 +331,19 @@
             with Docker, auto-scaling for variable workloads.</p>
         </article>
       </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, C++, Rust, Swift, Java, C#, JavaScript, SQL, C</dd></div>
+        <div><dt>ML &amp; GenAI</dt><dd>scikit-learn, Anthropic API, LangChain, RAG pipelines, Ollama, prompt engineering</dd></div>
+        <div><dt>Data &amp; HPC</dt><dd>Polars, Parquet, Pydantic, PostgreSQL, MongoDB, ChromaDB, Slurm, distributed transactions and consistency</dd></div>
+        <div><dt>Cloud &amp; DevOps</dt><dd>AWS (EC2, S3, SQS, Lambda, IAM, ECR), Docker, Docker Compose, GitHub Actions (CI/CD), pytest</dd></div>
+        <div><dt>Testing &amp; security</dt><dd>Fuzzing (Google FuzzTest, libFuzzer, AFL++, Honggfuzz), static analysis, vulnerability identification, automated testing</dd></div>
+        <div><dt>iOS &amp; real-time</dt><dd>Swift, SwiftUI, UIKit, AVFoundation/AVAudioEngine, GCD, Swift concurrency</dd></div>
+      </dl>
     </section>
 
     <!-- ================= AWARDS ================= -->
